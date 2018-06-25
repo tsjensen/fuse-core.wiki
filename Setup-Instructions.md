@@ -44,3 +44,5 @@ running website.
 That's it - congratulations! By the way, subsequent updates should be much faster and normally happen within seconds.  
 It is basically possible to even use [your own domain name](https://help.github.com/articles/using-a-custom-domain-with-github-pages/), but be warned: It is much harder to configure than the above. All the above steps are
 still needed, so the custom domain is something you can always add later.
+
+Also, you may want to delete the `README.*` files - after all, it's your website now!
