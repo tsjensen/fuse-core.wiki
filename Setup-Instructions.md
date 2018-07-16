@@ -39,7 +39,7 @@ running website.
 1. Save your changes by pressing the green **Commit changes** button at the bottom.
 1. Now go grab a coffee, as GitHub will need a few minutes to publish the site. On the *Settings* tab under
    *GitHub Pages*, there should (after a while) be a green box saying
-   > ✓ Your site is published at https://YOUR_GITHUB_USER.github.io/YOUR_REPO_NAME/
+   > ✓ Your site is published at https[]()://YOUR_GITHUB_USER.github.io/YOUR_REPO_NAME/
 
 That's it - congratulations! By the way, subsequent updates should be much faster and normally happen within seconds.  
 It is basically possible to even use [your own domain name](https://help.github.com/articles/using-a-custom-domain-with-github-pages/), but be warned: It is much harder to configure than the above. All the above steps are
