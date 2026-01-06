@@ -11,8 +11,9 @@ You need:
 No web development knowledge required! These instructions will guide you through the whole thing, until you have the
 running website.
 
-> *Hint:* The GitHub user ID and the "repository name" chosen later will make up your website URL. It will be
-  `https://YOUR_GITHUB_USER.github.io/YOUR_REPO_NAME/`. Keep this in mind when choosing those names.
+> [!TIP]
+> The GitHub user ID and the "repository name" chosen later will make up your website URL. It will be
+> `https://YOUR_GITHUB_USER.github.io/YOUR_REPO_NAME/`. Keep this in mind when choosing those names.
 
 ## Steps
 
@@ -31,18 +32,20 @@ running website.
    configured. Set the `show` field to `true` in order to display a link, or `false` to hide it.  
    You may add more links if you want, and you can reorder the list to change the order of links on the website.
 
-   > *Hint:* The icons are Font Awesome icons. Choose any icon from their
-   [solid](https://fontawesome.com/icons?d=gallery&s=solid) or
-   [brands](https://fontawesome.com/icons?d=gallery&s=brands) galleries. For example, the little
-   [android robot](https://fontawesome.com/icons/android?style=brands) can be chosen by giving `fab fa-android` as
-   the value for the link's `icon` field. So you have `fab` for brands, or `fas` for solid.
+   > *Hint:* The icons are Font Awesome icons. Choose any non-pro icon from their
+   [solid](https://fontawesome.com/search?s=solid) or
+   [brands](https://fontawesome.com/search?ip=brands) galleries. For example, the little
+   [android robot](https://fontawesome.com/icons/android?f=brands) can be chosen by giving `fa-brands fa-android` as
+   the value for the link's `icon` field. So you have `fa-brands` for brands, or `fa-solid` for solid.
 1. Save your changes by pressing the green **Commit changes** button at the bottom.
 1. Now go grab a coffee, as GitHub will need a few minutes to publish the site. On the *Settings* tab under
    *GitHub Pages*, there should (after a while) be a green box saying
-   > ✓ Your site is published at https[]()://YOUR_GITHUB_USER.github.io/YOUR_REPO_NAME/
+   > ✓ Your site is published at https://YOUR_GITHUB_USER.github.io/YOUR_REPO_NAME/
 
 That's it - congratulations! By the way, subsequent updates should be much faster and normally happen within seconds.  
-It is basically possible to even use [your own domain name](https://help.github.com/articles/using-a-custom-domain-with-github-pages/), but be warned: It is much harder to configure than the above. All the above steps are
-still needed, so the custom domain is something you can always add later.
+It is basically possible to even use
+[your own domain name](https://help.github.com/articles/using-a-custom-domain-with-github-pages/), but be warned:
+It is much harder to configure than the above. All the above steps are still needed, so the custom domain is something
+you can always add later.
 
 Also, you may want to delete the `README.*` files - after all, it's your website now!
